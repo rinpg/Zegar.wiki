@@ -1,8 +1,8 @@
-TODO:
--zapoznać się ze środowiskiem avr
--zapoznać się ze środowiskiem avr-gcc
+# TODO:
+* zapoznać się ze środowiskiem avr
+* zapoznać się ze środowiskiem avr-gcc
 
-Done:
-- readme 
-- dodano datasheet atmegi8
--
+# Done:
+* readme 
+* dodano datasheet atmegi8
+* -
