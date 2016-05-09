@@ -2,6 +2,7 @@
 * zapoznać się ze środowiskiem avr
 * zapoznać się ze środowiskiem avr-gcc
 * zapoznać się z datasheet DS3231
+*zapoznać się z poradnikami Mirosława Kardasia na temat mikrokontrolerów i ustawienia środowiska do pracy
 
 # Done:
 * readme 
