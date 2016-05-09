@@ -5,4 +5,5 @@
 # Done:
 * readme 
 * dodano datasheet atmegi8
+* zapoznanie się ze specyfikacją i działaniem Timerów i Przerwań w mikrokontrolerach na podstawie datasheet Atmega8; czas: 1 godzina
 * -
