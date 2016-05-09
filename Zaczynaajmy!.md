@@ -1,6 +1,7 @@
 # TODO:
 * zapoznać się ze środowiskiem avr
 * zapoznać się ze środowiskiem avr-gcc
+* zapoznać się z datasheet DS3231
 
 # Done:
 * readme 
