@@ -7,4 +7,5 @@
 * readme 
 * dodano datasheet atmegi8
 * zapoznanie się ze specyfikacją i działaniem Timerów i Przerwań w mikrokontrolerach na podstawie datasheet Atmega8; czas: 1 godzina
+* dodano datasheet DS3231 (real-time clock)
 * -
